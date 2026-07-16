@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Nathan 👋
 
-<!--
-**nathan-perkins/nathan-perkins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build full-stack applications with React and C#/.NET and deploy them on Azure.
 
-Here are some ideas to get you started:
+### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building CI/CD pipeline and IaC template to use for my company's internal apps
+- Preparing my Lengua Linguist project for a complete overhaul and new UI by implementing unit and integration tests
+- Working through Anton Martyniuk's .NET Senior Playbook
+
+
+### Tech I work with
+
+<img src="https://skillicons.dev/icons?i=react,typescript,cs,dotnet,aspdotnet,azure,python,node" />
+
+### Reach me
+
+- LinkedIn: https://www.linkedin.com/in/nathan-perkins-612981300/
