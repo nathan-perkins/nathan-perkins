@@ -11,7 +11,7 @@ I build full-stack applications with React and C#/.NET and deploy them on Azure.
 
 ### Tech I work with
 
-<img src="https://skillicons.dev/icons?i=react,typescript,cs,dotnet,aspdotnet,azure,python,node" />
+<img src="https://skillicons.dev/icons?i=react,typescript,cs,dotnet,azure,vercel,python,node" />
 
 ### Reach me
 
