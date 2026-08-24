@@ -5,7 +5,7 @@ I build full-stack applications with React and C#/.NET and deploy them on Azure.
 ### What I'm working on
 
 - Building CI/CD pipeline and IaC template to use for my company's internal apps
-- Preparing my Lengua Linguist project for a complete overhaul and new UI by implementing unit and integration tests
+- Implementing a major refactor of my LenguaLinguist project, including a new UI
 - Working through Anton Martyniuk's .NET Senior Playbook
 
 
