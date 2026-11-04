@@ -4,7 +4,7 @@ I build full-stack applications with React and C#/.NET and deploy them on Azure.
 
 ### What I'm working on
 
-- Building CI/CD pipeline and IaC template to use for my company's internal apps
+- Migrating a full-stack React/.NET application from Vercel/Azure to Proxmox on self-hosted infrastructure
 - Implementing a major refactor of my LenguaLinguist project, including a new UI
 - Working through Anton Martyniuk's .NET Senior Playbook
 
